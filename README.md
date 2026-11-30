@@ -31,6 +31,26 @@ php artisan storage:link
 php artisan serve
 ```
 
+## Locally Project Hosting Command
+
+```bash
+* php artisan serve --port=8000 --host=0.0.0.0
+```
+
+## Check IP
+
+```bash
+* ipconfig
+* Ip will show like -> 192.168.0.210
+```
+
+## Local Server Link(Combination Of My Ip & Server Port)
+
+```bash
+* Link: 192.168.0.210:8000
+```
+Note: Accessable from any device under same network (same router).
+
 ## If Project Have alpine,react or vue Dependencies (Then Run This Extra Command)
 
 ```bash
@@ -46,24 +66,52 @@ npm run dev
 # OR production build
 npm run build
 ```
+
 ## Project Deployment To Live Server Through Git
 
-2. If SubDomain / Addon Domain then procedure is:
+If SubDomain / Addon Domain then procedure is:
 
 ```bash
 ## Create Folder
 
-* cPanel->Domains->create a new domain
-* enter domin name like this: subdomain.maindomain.com/in/xyz
-* don't check share document root as it will select the main domain and this sub Domain will open the main domain website.
-* Select or enter the root path of the created folder earlier. (that means this subdomain is linked with that folder path)
+* CPanel->Terminal->Run command->xyz.com
+Note: Better to use full website name as folder name.
 ```
+
+> [!WARNING]
+> **Note:** Process is same for SubDomain and Addon Domain but for SubDomain it links under a main Domain. Based on your project follow any of this 2 bellow process.
+
 ```bash
 ## Create SubDomain
 
-* cPanel->Domains->create a new domain
-* enter domin name like this: subdomain.maindomain.com/in/xyz
-* don't check share document root as it will select the main domain and this sub Domain will open the main domain website.
-* Select or enter the root path of the created folder earlier. (that means this subdomain is linked with that folder path)
+* CPanel->Domains->create a new domain
+* Enter domin name like this: subdomain.maindomain.com/in/xyz
+* Do not check share document root as it will select the main Domain and this SubDomain will open the main domain website.
+* Select or enter the root path of the created folder earlier. (that means this SubDomain is linked with that folder path).
+
+```
+
+```bash
+## Create Addon Domain
+
+* CPanel->Domains->create a new domain
+* Enter domin name like this: addondomain.com/in/xyz
+* Do not check share document root as it will select the main Domain and this SubDomain will open the main domain website.
+* Select or enter the root path of the created folder earlier. (that means this SubDomain is linked with that folder path).
+```
+
+```bash
+## Create Database For The Project
+
+* CPanel->Database Wizard->Create Database
+* At notepad save the database name,user name and password for later use.
+```
+Note: Better to use the domain name (domain_db)
+
+```bash
+### Create Git Repository
+
+* Cpanel->Git->create
+* Toggle off the clone a repository-> repository path -> repository name-> create.
 ```
 
