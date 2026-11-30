@@ -48,7 +48,7 @@ npm run build
 ```
 ## Project Deployment To Live Server Through Git
 
-2. If SubDomain / Adon Domain
+2. If SubDomain / Addon Domain then procedure is:
 
 ```bash
 ## Create Folder
