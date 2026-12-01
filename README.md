@@ -13,6 +13,8 @@ cp .env.example .env
 # 4. Install PHP dependencies
 composer install
 
+composer update(optional)
+
 # 5. Generate application key
 php artisan key:generate
 
@@ -113,5 +115,10 @@ Note: Better to use the domain name (domain_db)
 
 * Cpanel->Git->create
 * Toggle off the clone a repository-> repository path -> repository name-> create.
+* Copy the path and connect to local project.(Using git bash at local)
+```
+
+```bash
+### 
 ```
 
