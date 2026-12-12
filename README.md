@@ -68,6 +68,33 @@ npm run dev
 # OR production build
 npm run build
 ```
+## General SSH Commands
+
+```bash
+
+# See the SSH Connections
+cat ~/.ssh/config
+
+# To edit the SSH connection
+nano ~/.ssh/config
+
+# To open it at the note pad
+notepad ~/.ssh/config
+
+```
+
+## SSH Configuration And Connect to Server
+
+'''bash
+# See if SSH key generated or not
+ls -la ~/.ssh
+
+# If SSH is key is not generated (Optional)
+ssh-keygen -t ed25519  (It will generate your SSH credential)
+
+# Copy the public key
+cat ~/.ssh/id_ed25519.pub
+'''
 
 ## Project Deployment To Live Server Through Git
 
