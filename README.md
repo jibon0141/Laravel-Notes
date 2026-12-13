@@ -85,7 +85,7 @@ notepad ~/.ssh/config
 
 ## SSH Configuration And Connect to Server
 
-'''bash
+```bash
 # See if SSH key generated or not
 ls -la ~/.ssh
 
@@ -94,7 +94,7 @@ ssh-keygen -t ed25519  (It will generate your SSH credential)
 
 # Copy the public key
 cat ~/.ssh/id_ed25519.pub
-'''
+```
 
 ## Project Deployment To Live Server Through Git
 
