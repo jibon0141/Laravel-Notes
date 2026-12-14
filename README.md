@@ -94,6 +94,34 @@ ssh-keygen -t ed25519  (It will generate your SSH credential)
 
 # Copy the public key
 cat ~/.ssh/id_ed25519.pub
+
+# Add the Public Key to the Server (Shared Hosting)
+
+Method A — Using the cPanel UI:
+
+* Go to cPanel → SSH Access → Manage SSH Keys → Import Key.
+* Enter any name in the Key Name field and paste the copied public key into the Public Key field. Leave the Private Key field empty, then click Import.
+* Go back to Manage SSH Keys, find the imported key, click Manage next to it, and then click Authorize.
+
+Method B — Using cPanel Terminal (If Available)
+
+mkdir -p ~/.ssh && chmod 700 ~/.ssh
+echo "YOUR_COPIED_PUBLIC_KEY" >> ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+
+Note: Follow any of thsese two method.
+
+# Set Up an SSH Shortcut in Your Local ~/.ssh/config (Optional, but Recommended)
+First, check your existing SSH configuration:
+cat ~/.ssh/config
+
+To add a new server, open the configuration file using notepad ~/.ssh/config (or nano ~/.ssh/config) and add the following configuration:
+Host myserver
+    HostName your_cpanel_hostname
+    User your_cpanel_username
+    Port your_ssh_port
+    IdentityFile ~/.ssh/id_xxxxxx
+    IdentitiesOnly yes
 ```
 
 ## Project Deployment To Live Server Through Git
